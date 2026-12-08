@@ -1,0 +1,17 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 300,
+  "patience": 30,
+  "hidden": 64,
+  "layers": 2,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "loss": "log1p MSE",
+  "pooling": "sum",
+  "device": "cpu",
+  "torch_version": "2.15.0"
+}
